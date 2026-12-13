@@ -36,20 +36,274 @@
 <section class="cta-strip"><div><h2>Ready for your Highland story?</h2><p>Pick your dates and let's get the good times on the calendar.</p></div><button class="btn btn-primary" onclick="openBooking()">Start booking →</button></section>
 </main>
 
-<section id="stays" class="page"><div class="page-hero"><div class="eyebrow">Find your happy place</div><h1>Places to stay</h1><p>Five villages, a whole lot of choice. Browse your options and choose the base for your next Highland escape.</p></div><div class="content"><div class="result-bar"><div><b id="stayCount">6 stays</b><div class="policy">Illustrative accommodation and sample prices for this fictional resort.</div></div><select id="stayFilter" onchange="renderStays()" style="padding:11px;border:1px solid var(--line);border-radius:10px"><option value="all">All accommodation</option><option value="Caravan">Caravans</option><option value="Lodge">Lodges</option><option value="Family themed">Family themed</option><option value="Owners' collection">Owners' collection</option></select></div><div class="stay-grid" id="allStays"></div></div></section>
 
-<section id="things" class="page"><div class="page-hero"><div class="eyebrow">Make every day count</div><h1>Things to do</h1><p>From poolside fun to big-top nights, there's plenty to pack into your stay.</p></div><div class="content"><div class="experiences" id="experienceGrid"></div></div></section>
-<section id="dining" class="page"><div class="page-hero"><div class="eyebrow">Good food, good company</div><h1>Food & drink</h1><p>Easy breakfasts, family dinners, sweet treats and a hot bite whenever the day takes you.</p></div><div class="content"><div class="experiences" id="diningGrid"></div><div class="notice">Park Pantry is open 24 hours, with a hot-food counter for breakfast rolls, toasties, paninis and hot snacks when the restaurants are closed. Outlet hours may vary by season.</div></div></section>
-<section id="map" class="page"><div class="page-hero"><div class="eyebrow">Find your way around</div><h1>The park map</h1><p>Explore the villages, attractions, facilities and routes around Raffy Parkin.</p></div><div class="content"><div class="map-panel"><div id="mapDisplay" class="map-placeholder"><div class="map-inner"><div class="map-icon">🗺️</div><h3>Your illustrated park map goes here</h3><p>Upload the finished Raffy Parkin visitor map below. It will appear here in the map viewer.</p><label class="btn btn-primary" for="mapFile">Add map image</label></div></div><div class="map-sidebar"><h3>Park directory</h3><div class="map-list"><span><b>01</b> Highland House</span><span><b>02</b> Splash Highlands</span><span><b>03</b> The Big Top</span><span><b>04</b> The Market Square</span><span><b>05</b> Park Pantry</span><span><b>06</b> The Food Yard</span><span><b>07</b> Heatherfield</span><span><b>08</b> Silver Birch</span><span><b>09</b> Golden Cairn</span><span><b>10</b> Wonderwood</span><span><b>11</b> Highland Estates</span><span><b>12</b> The Highland Club</span><span><b>13</b> Adventure Course</span><span><b>14</b> Spa & Wellness</span><span><b>15</b> Outdoor Cinema</span><span><b>16</b> Pet-Friendly Centre</span><span><b>17</b> Park First Aid</span><span><b>18</b> Staff Village</span><span><b>19</b> Training Academy</span><span><b>20</b> Operations Centre</span><span><b>21</b> Events Venue</span><span><b>22</b> Outdoor Gardens</span><span><b>23</b> Shuttle Hub</span><span><b>24</b> Highland Gateway</span></div><div class="notice">Safety key: 🔴 Fire point &nbsp; 🟠 Assembly point &nbsp; 🟢 First aid &nbsp; 🔵 Emergency access. Follow on-site signs and staff instructions.</div><div class="map-upload"><label class="field"><label for="mapFile">Upload your map image</label><input id="mapFile" type="file" accept="image/*"></label><p class="policy">Choose a PNG, JPG or WebP image. It previews on this page in your browser.</p></div></div></div></div></section>
-<section id="offers" class="page"><div class="page-hero"><div class="eyebrow">A little extra magic</div><h1>Offers & little treats</h1><p>Sample offers for the Raffy Parkin booking experience. These are fictional promotions, not redeemable discounts.</p></div><div class="content"><div class="experiences"><article class="experience"><div class="emoji">🌲</div><span class="pill">Highland escape</span><h3>Stay a little longer</h3><p>Plan a longer break and leave room for slow mornings, woodland walks and another dip in the pool.</p><button class="btn btn-light" onclick="openBooking()">Explore stays</button></article><article class="experience"><div class="emoji">💦</div><span class="pill">Family time</span><h3>Splash & stay</h3><p>Build your break around Splash Highlands and all the family fun at The Big Top.</p><button class="btn btn-light" onclick="openBooking()">Find dates</button></article><article class="experience"><div class="emoji">🐾</div><span class="pill">Bring the dog</span><h3>Paws on holiday</h3><p>Dog-friendly accommodation options, walking areas and pet wash facilities.</p><button class="btn btn-light" onclick="showPage('stays')">View pet-friendly stays</button></article></div></div></section>
-<section id="careers" class="page"><div class="page-hero"><div class="eyebrow">Come make memories with us</div><h1>Careers at Raffy Parkin</h1><p>Be part of a welcoming team delivering brilliant guest experiences throughout the year. Seasonal and year-round opportunities are part of our fictional resort world.</p></div><div class="content"><div class="map-panel" style="grid-template-columns:1fr 1fr"><div class="feature-copy" style="background:var(--pine)"><div class="eyebrow">Find your team</div><h2 style="color:white">A job with a view.</h2><p>Explore opportunities across guest services, housekeeping, food and drink, entertainment, retail, grounds, transport and operations.</p><p style="font-size:12px;color:#d7e4d8">Seasonal teams support spring–autumn and winter operations, with year-round leadership and essential services.</p></div><div class="map-sidebar"><h3>Application form</h3><form id="careerForm"><div class="field"><label>Full name</label><input required name="name" placeholder="Your name"></div><div class="field" style="margin-top:12px"><label>Email address</label><input required type="email" name="email" placeholder="you@example.com"></div><div class="field" style="margin-top:12px"><label>Area of interest</label><select name="role" required><option value="">Choose a team</option><option>Guest services & reception</option><option>Housekeeping</option><option>Food & drink</option><option>Entertainment & activities</option><option>Retail</option><option>Grounds & maintenance</option><option>Transport</option><option>Operations & management</option></select></div><div class="field" style="margin-top:12px"><label>Preferred season</label><select name="season"><option>Year-round</option><option>Spring–autumn</option><option>Winter</option><option>Flexible</option></select></div><div class="field" style="margin-top:12px"><label>Tell us a little about yourself</label><textarea name="about" rows="3" placeholder="Your experience, interests or what you'd bring to the team"></textarea></div><button class="btn btn-primary" style="margin-top:14px;width:100%">Submit sample application</button><p class="policy">Demo form only. Your application stays in this browser and is not sent to a real employer.</p></form></div></div></div></section>
-<section id="account" class="page"><div class="page-hero"><div class="eyebrow">Your getaway, all together</div><h1>My bookings</h1><p>Look up the sample bookings you've made in this browser.</p></div><div class="content"><div id="bookingList"></div><div class="cta-strip" style="margin:30px 0 0"><div><h2>Planning your next break?</h2><p>Your next Highland story starts here.</p></div><button class="btn btn-primary" onclick="openBooking()">Book a stay</button></div></div></section>
-<section id="rewards" class="page"><div class="page-hero"><div class="eyebrow">The good things add up</div><h1>Raffy Rewards</h1><p>A fictional loyalty club for returning guests, with little surprises and exclusive member-style offers.</p></div><div class="content"><div class="experience"><div class="emoji">✦</div><h3>More memories, more perks</h3><p>In this demo, Raffy Rewards is a concept only. A future live version could include member profiles, stay history and reward balances.</p></div></div></section>
+<section id="stays" class="page">
+  <div class="page-hero">
+    <div class="eyebrow">Find your happy place</div>
+    <h1>Places to stay</h1>
+    <p>Five villages, a whole lot of choice. Browse your options and choose the base for your next Highland escape.</p>
+  </div>
+  <div class="content">
+    <div class="result-bar">
+      <div>
+        <b id="stayCount">6 stays</b>
+        <div class="policy">Illustrative accommodation and sample prices for this fictional resort.</div>
+      </div>
+      <select id="stayFilter" onchange="renderStays()" style="padding:11px;border:1px solid var(--line);border-radius:10px">
+        <option value="all">All accommodation</option>
+        <option value="Caravan">Caravans</option>
+        <option value="Lodge">Lodges</option>
+        <option value="Family themed">Family themed</option>
+        <option value="Owners' collection">Owners' collection</option>
+      </select>
+    </div>
+    <div class="stay-grid" id="allStays"></div>
+  </div>
+</section>
+
+<section id="things" class="page">
+  <div class="page-hero">
+    <div class="eyebrow">Make every day count</div>
+    <h1>Things to do</h1>
+    <p>From poolside fun to big-top nights, there's plenty to pack into your stay.</p>
+  </div>
+  <div class="content">
+    <div class="experiences" id="experienceGrid"></div>
+  </div>
+</section>
+
+<section id="dining" class="page">
+  <div class="page-hero">
+    <div class="eyebrow">Good food, good company</div>
+    <h1>Food & drink</h1>
+    <p>Easy breakfasts, family dinners, sweet treats and a hot bite whenever the day takes you.</p>
+  </div>
+  <div class="content">
+    <div class="experiences" id="diningGrid"></div>
+    <div class="notice">Park Pantry is open 24 hours, with a hot-food counter for breakfast rolls, toasties, paninis and hot snacks when the restaurants are closed. Outlet hours may vary by season.</div>
+  </div>
+</section>
+
+<section id="map" class="page">
+  <div class="page-hero">
+    <div class="eyebrow">Find your way around</div>
+    <h1>The park map</h1>
+    <p>Explore the villages, attractions, facilities and routes around Raffy Parkin.</p>
+  </div>
+  <div class="content">
+    <div class="map-panel">
+      <div id="mapDisplay" class="map-placeholder" style="padding:0;overflow:hidden;">
+        <img src="raffyparkinmap.png"
+             alt="Raffy Parkin illustrated visitor map"
+             style="width:100%;height:auto;display:block;border-radius:16px;">
+      </div>
+      <div class="map-sidebar">
+        <h3>Park directory</h3>
+        <div class="map-list">
+          <span><b>01</b> Highland House</span>
+          <span><b>02</b> Splash Highlands</span>
+          <span><b>03</b> The Big Top</span>
+          <span><b>04</b> The Market Square</span>
+          <span><b>05</b> Park Pantry</span>
+          <span><b>06</b> The Food Yard</span>
+          <span><b>07</b> Heatherfield</span>
+          <span><b>08</b> Silver Birch</span>
+          <span><b>09</b> Golden Cairn</span>
+          <span><b>10</b> Wonderwood</span>
+          <span><b>11</b> Highland Estates</span>
+          <span><b>12</b> The Highland Club</span>
+          <span><b>13</b> Adventure Course</span>
+          <span><b>14</b> Spa & Wellness</span>
+          <span><b>15</b> Outdoor Cinema</span>
+          <span><b>16</b> Pet-Friendly Centre</span>
+          <span><b>17</b> Park First Aid</span>
+          <span><b>18</b> Staff Village</span>
+          <span><b>19</b> Training Academy</span>
+          <span><b>20</b> Operations Centre</span>
+          <span><b>21</b> Events Venue</span>
+          <span><b>22</b> Outdoor Gardens</span>
+          <span><b>23</b> Shuttle Hub</span>
+          <span><b>24</b> Highland Gateway</span>
+        </div>
+        <div class="notice">
+          Safety key: 🔴 Fire point &nbsp; 🟠 Assembly point &nbsp;
+          🟢 First aid &nbsp; 🔵 Emergency access.
+          Follow on-site signs and staff instructions.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="offers" class="page">
+  <div class="page-hero">
+    <div class="eyebrow">A little extra magic</div>
+    <h1>Offers & little treats</h1>
+    <p>Sample offers for the Raffy Parkin booking experience. These are fictional promotions, not redeemable discounts.</p>
+  </div>
+  <div class="content">
+    <div class="experiences">
+      <article class="experience">
+        <div class="emoji">🌲</div>
+        <span class="pill">Highland escape</span>
+        <h3>Stay a little longer</h3>
+        <p>Plan a longer break and leave room for slow mornings, woodland walks and another dip in the pool.</p>
+        <button class="btn btn-light" onclick="openBooking()">Explore stays</button>
+      </article>
+      <article class="experience">
+        <div class="emoji">💦</div>
+        <span class="pill">Family time</span>
+        <h3>Splash & stay</h3>
+        <p>Build your break around Splash Highlands and all the family fun at The Big Top.</p>
+        <button class="btn btn-light" onclick="openBooking()">Find dates</button>
+      </article>
+      <article class="experience">
+        <div class="emoji">🐾</div>
+        <span class="pill">Bring the dog</span>
+        <h3>Paws on holiday</h3>
+        <p>Dog-friendly accommodation options, walking areas and pet wash facilities.</p>
+        <button class="btn btn-light" onclick="showPage('stays')">View pet-friendly stays</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="careers" class="page">
+  <div class="page-hero">
+    <div class="eyebrow">Come make memories with us</div>
+    <h1>Careers at Raffy Parkin</h1>
+    <p>Be part of a welcoming team delivering brilliant guest experiences throughout the year. Seasonal and year-round opportunities are part of our fictional resort world.</p>
+  </div>
+  <div class="content">
+    <div class="map-panel" style="grid-template-columns:1fr 1fr">
+      <div class="feature-copy" style="background:var(--pine)">
+        <div class="eyebrow">Find your team</div>
+        <h2 style="color:white">A job with a view.</h2>
+        <p>Explore opportunities across guest services, housekeeping, food and drink, entertainment, retail, grounds, transport and operations.</p>
+        <p style="font-size:12px;color:#d7e4d8">Seasonal teams support spring–autumn and winter operations, with year-round leadership and essential services.</p>
+      </div>
+      <div class="map-sidebar">
+        <h3>Application form</h3>
+        <form id="careerForm">
+          <div class="field">
+            <label>Full name</label>
+            <input required name="name" placeholder="Your name">
+          </div>
+          <div class="field" style="margin-top:12px">
+            <label>Email address</label>
+            <input required type="email" name="email" placeholder="you@example.com">
+          </div>
+          <div class="field" style="margin-top:12px">
+            <label>Area of interest</label>
+            <select name="role" required>
+              <option value="">Choose a team</option>
+              <option>Guest services & reception</option>
+              <option>Housekeeping</option>
+              <option>Food & drink</option>
+              <option>Entertainment & activities</option>
+              <option>Retail</option>
+              <option>Grounds & maintenance</option>
+              <option>Transport</option>
+              <option>Operations & management</option>
+            </select>
+          </div>
+          <div class="field" style="margin-top:12px">
+            <label>Preferred season</label>
+            <select name="season">
+              <option>Year-round</option>
+              <option>Spring–autumn</option>
+              <option>Winter</option>
+              <option>Flexible</option>
+            </select>
+          </div>
+          <div class="field" style="margin-top:12px">
+            <label>Tell us a little about yourself</label>
+            <textarea name="about" rows="3" placeholder="Your experience, interests or what you'd bring to the team"></textarea>
+          </div>
+          <button class="btn btn-primary" style="margin-top:14px;width:100%">Submit sample application</button>
+          <p class="policy">Demo form only. Your application stays in this browser and is not sent to a real employer.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="account" class="page">
+  <div class="page-hero">
+    <div class="eyebrow">Your getaway, all together</div>
+    <h1>My bookings</h1>
+    <p>Look up the sample bookings you've made in this browser.</p>
+  </div>
+  <div class="content">
+    <div id="bookingList"></div>
+    <div class="cta-strip" style="margin:30px 0 0">
+      <div>
+        <h2>Planning your next break?</h2>
+        <p>Your next Highland story starts here.</p>
+      </div>
+      <button class="btn btn-primary" onclick="openBooking()">Book a stay</button>
+    </div>
+  </div>
+</section>
+
+<section id="rewards" class="page">
+  <div class="page-hero">
+    <div class="eyebrow">The good things add up</div>
+    <h1>Raffy Rewards</h1>
+    <p>A fictional loyalty club for returning guests, with little surprises and exclusive member-style offers.</p>
+  </div>
+  <div class="content">
+    <div class="experience">
+      <div class="emoji">✦</div>
+      <h3>More memories, more perks</h3>
+      <p>In this demo, Raffy Rewards is a concept only. A future live version could include member profiles, stay history and reward balances.</p>
+    </div>
+  </div>
+</section>
+
 </main>
-<footer class="footer"><div class="footer-grid"><div><a class="brand" href="#" onclick="showPage('home');return false" style="color:#fff"><span class="brandmark" style="background:#e6b84f;color:#123c35">✦</span><span><strong style="color:#fff">Raffy Parkin</strong><small style="color:#b9cfba">Highland family escapes</small></span></a><p>A fictional Highland family resort concept near Kingussie, Scotland. Made for big days, slow mornings and memories together.</p></div><div><h3>Explore</h3><a href="#" onclick="showPage('stays');return false">Accommodation</a><a href="#" onclick="showPage('things');return false">Things to do</a><a href="#" onclick="showPage('dining');return false">Food & drink</a><a href="#" onclick="showPage('map');return false">Park map</a></div><div><h3>Plan your stay</h3><a href="#" onclick="openBooking();return false">Book a stay</a><a href="#" onclick="showPage('offers');return false">Offers</a><a href="#" onclick="showPage('account');return false">My bookings</a><a href="#" onclick="showPage('rewards');return false">Raffy Rewards</a></div><div><h3>More from us</h3><a href="#" onclick="showPage('careers');return false">Careers</a><a href="#" onclick="showPage('map');return false">Getting around</a><p>Open all year · Dog friendly<br>Scottish Highlands</p></div></div><div class="copyright">© 2026 Raffy Parkin — fictional resort website demonstration. No real accommodation, payment or reservation service is provided.</div></footer>
 
-<div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle"><div class="modal" id="modalContent"></div></div>
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <a class="brand" href="#" onclick="showPage('home');return false" style="color:#fff">
+        <span class="brandmark" style="background:#e6b84f;color:#123c35">✦</span>
+        <span>
+          <strong style="color:#fff">Raffy Parkin</strong>
+          <small style="color:#b9cfba">Highland family escapes</small>
+        </span>
+      </a>
+      <p>A fictional Highland family resort concept near Kingussie, Scotland. Made for big days, slow mornings and memories together.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <a href="#" onclick="showPage('stays');return false">Accommodation</a>
+      <a href="#" onclick="showPage('things');return false">Things to do</a>
+      <a href="#" onclick="showPage('dining');return false">Food & drink</a>
+      <a href="#" onclick="showPage('map');return false">Park map</a>
+    </div>
+    <div>
+      <h3>Plan your stay</h3>
+      <a href="#" onclick="openBooking();return false">Book a stay</a>
+      <a href="#" onclick="showPage('offers');return false">Offers</a>
+      <a href="#" onclick="showPage('account');return false">My bookings</a>
+      <a href="#" onclick="showPage('rewards');return false">Raffy Rewards</a>
+    </div>
+    <div>
+      <h3>More from us</h3>
+      <a href="#" onclick="showPage('careers');return false">Careers</a>
+      <a href="#" onclick="showPage('map');return false">Getting around</a>
+      <p>Open all year · Dog friendly<br>Scottish Highlands</p>
+    </div>
+  </div>
+  <div class="copyright">© 2026 Raffy Parkin — fictional resort website demonstration. No real accommodation, payment or reservation service is provided.</div>
+</footer>
+
+<div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+  <div class="modal" id="modalContent"></div>
+</div>
 <div class="toast" id="toast"></div>
+
 <script>
 const stays=[
 {id:'heather',name:'Heatherfield',village:'Bronze Village',type:'Caravan',tag:'Easy-going family favourite',beds:2,guests:4,price:89,art:'🏡',artClass:'art-heather',desc:'A comfortable modern base for relaxed family breaks, with everything you need close at hand.'},
