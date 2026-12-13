@@ -363,5 +363,10 @@ const today=new Date();const tomorrow=new Date(today);tomorrow.setDate(today.get
 renderHome();renderStays();renderExperiences();
 </script>
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+  emailjs.init({
+    publicKey: "q23wZuAx1DG8TFEzV"
+  });
+</script>
 </body>
 </html>
